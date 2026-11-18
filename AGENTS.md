@@ -53,8 +53,29 @@
 - `$loop-engineer` — 多 skill package 设计
 
 ### 🚀 部署治理
-- `$skill-deploy` — 一键融合部署 + 后平滑
+- `$skill-deploy` — 一键融合部署；Phase 5 只写入平滑规则不执行（2026-11-18 治理变更）
 - `$skill-governor` — skill 治理
+
+### 🔬 新增能力族（2026-11-18 收录，Apache 2.0）
+
+本仓库新增 41 个科研技能，来源与许可见 [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md)。
+
+| 能力族 | 数量 | 代表技能 |
+|---|---|---|
+| 论文生成流水线 | 1 | `$paper-orchestra` — 五阶段流水线 + 5 个自动评审器，输出 LaTeX/Markdown/DOCX |
+| 结构生物学与蛋白质 | 9 | `$alphafold-database-fetch-and-analyze`、`$pdb-database`、`$pymol` |
+| 基因组与变异 | 10 | `$clinvar-database`、`$gnomad-database`、`$ensembl-database` |
+| 化合物与药物 | 5 | `$chembl-database`、`$pubchem-database`、`$clinical-trials-database` |
+| 文献检索 | 5 | `$pubmed-database`、`$literature-search-arxiv` |
+| 转录组与表达 | 2 | `$gtex-database`、`$human-protein-atlas-database` |
+| 前沿模型 | 4 | `$alphagenome-single-variant-analysis`、`$predictingthepast` |
+| 序列与本体 | 2 | `$ncbi-sequence-fetch`、`$embl-ebi-ols` |
+| 工具类 | 3 | `$credentials`、`$uv`、`$workflow-skill-creator` |
+
+> **完整 40 项清单**（含逐项说明）见 [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md) §2。
+>
+> **不写入路由表的原因**：这批技能是并列能力，彼此无主从。按新治理规范，
+> 品牌包只声明事实（有哪些能力），路由由消费端 agent 按场景自行决定。
 
 ## 🔗 典型联动链路
 

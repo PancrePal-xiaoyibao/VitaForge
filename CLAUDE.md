@@ -53,8 +53,28 @@
 - `/loop-engineer` — 多 skill package 设计与编排
 
 ### 🚀 部署治理
-- `/skill-deploy` — 一键融合部署 + 后平滑（路由双向一致性）
+- `/skill-deploy` — 一键融合部署；Phase 5 只写入平滑规则不执行（2026-11-18 治理变更）
 - `/skill-governor` — 单 skill 开发与质量门控
+
+### 🔬 新增能力族（2026-11-18 收录，Apache 2.0）
+
+本仓库新增 41 个科研技能（40 个生物医学数据库查询 + 1 个论文生成流水线）。
+
+| 能力族 | 数量 | 代表 |
+|---|---|---|
+| 论文生成流水线 | 1 | `/paper-orchestra`（输出 LaTeX / Markdown / DOCX） |
+| 结构生物学与蛋白质 | 9 | `/alphafold-database-fetch-and-analyze`、`/pdb-database`、`/pymol` |
+| 基因组与变异 | 10 | `/clinvar-database`、`/gnomad-database`、`/ensembl-database` |
+| 化合物与药物 | 5 | `/chembl-database`、`/pubchem-database` |
+| 文献检索 | 5 | `/pubmed-database`、`/literature-search-arxiv` |
+| 转录组与表达 | 2 | `/gtex-database`、`/human-protein-atlas-database` |
+| 前沿模型 | 4 | `/alphagenome-single-variant-analysis`、`/predictingthepast` |
+| 序列与本体 | 2 | `/ncbi-sequence-fetch`、`/embl-ebi-ols` |
+| 工具类 | 3 | `/credentials`、`/uv`、`/workflow-skill-creator` |
+
+完整 40 项清单与许可声明见 [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md)。
+
+> 不写入路由表的原因：这批技能是并列能力，彼此无主从。品牌包只声明事实，路由由消费端自行决定。
 
 ## 🔗 典型联动链路
 

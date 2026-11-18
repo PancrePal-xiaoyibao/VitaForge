@@ -17,7 +17,7 @@
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-BSL%201.1-blue.svg" alt="License: BSL 1.1" /></a>
   <a href="./ETHICS.md"><img src="https://img.shields.io/badge/Ethics-Medical%20%26%20AI%20Responsible-red.svg" alt="Ethics" /></a>
   <a href="#-一键部署"><img src="https://img.shields.io/badge/Platforms-Claude%20%7C%20Codex%20%7C%20Gemini-green.svg" alt="Platforms" /></a>
-  <a href="#-技能矩阵"><img src="https://img.shields.io/badge/Skills-28%20%2B%20orchestrator-orange.svg" alt="Skills" /></a>
+  <a href="#-技能矩阵"><img src="https://img.shields.io/badge/Skills-65%20%2B%20orchestrator-orange.svg" alt="Skills" /></a>
   <a href="#-一键部署"><img src="https://img.shields.io/badge/Deploy-One--Click-success.svg" alt="One-Click Deploy" /></a>
   <img src="https://img.shields.io/badge/中文-友好-brightgreen.svg" alt="中文友好" />
 </p>
@@ -30,7 +30,7 @@
   <tr>
     <td align="center"><b>SPEC + OODA</b><br /><sub>从模糊问题到可执行研究闭环</sub></td>
     <td align="center"><b>Single Cell → Bedside</b><br /><sub>测序分析、文献证据与临床语境贯通</sub></td>
-    <td align="center"><b>28 Skills + Orchestrator</b><br /><sub>Claude / Codex / Gemini 三平台部署</sub></td>
+    <td align="center"><b>65 Skills + Orchestrator</b><br /><sub>Claude / Codex / Gemini 三平台部署（含 41 项 Apache 2.0 收录资产）</sub></td>
     <td align="center"><b>BSL + Ethics</b><br /><sub>面向商业化的责任边界与授权模型</sub></td>
   </tr>
 </table>
@@ -208,7 +208,7 @@ npm install -g @google/gemini-cli && gemini
 详细步骤见 README「🚀 一键部署」章节。
 ```
 
-部署完成后，`/vitaforge-orchestrator` `/ai4s-lab` `/scrna-bindlab-full-workflow` `/medical-advisory` `/nsfc-proposal-advisor` 等 28+ 命令立即可用。**推荐同时挂上医学 MCP**（PubMed / OpenAlex / KnowS / 秘塔），详见 [`docs/medical-mcp-servers.md`](./docs/medical-mcp-servers.md)。
+部署完成后，`/vitaforge-orchestrator` `/ai4s-lab` `/scrna-bindlab-full-workflow` `/medical-advisory` `/nsfc-proposal-advisor` 等 65+ 命令立即可用。**推荐同时挂上医学 MCP**（PubMed / OpenAlex / KnowS / 秘塔），详见 [`docs/medical-mcp-servers.md`](./docs/medical-mcp-servers.md)。
 
 ---
 
@@ -587,7 +587,7 @@ aider
 
 走 [`docs/agent-deployment-rules.md` §6 决策树](./docs/agent-deployment-rules.md#6--决策树你的-agent-属于哪一层) —— 15 个主流 agent 的快速对照表 + 判定算法。
 
-> 📌 部署后，所有 28 个 skill + 主调度 `vitaforge-orchestrator` 立即可用。
+> 📌 部署后，所有 65 个 skill + 主调度 `vitaforge-orchestrator` 立即可用。
 > - **Tier A 用户**：直接 `/vitaforge-orchestrator`（或 `$`/自然语言）让主调度路由
 > - **Tier B 用户**：用 B1 第 ④ 步的「触发话术」让主调度路由
 
